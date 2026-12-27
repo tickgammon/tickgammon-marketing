@@ -1,0 +1,115 @@
+/* ✨ Cartes spéciales (20/12/2026) — à charger après /cards/pack.css (même face de carte, style A) */
+
+.sp-slot { position: relative; width: var(--tgc-cw, 110px); aspect-ratio: 5 / 7; flex: none; cursor: zoom-in; --tgc-cw: inherit; }
+.sp-slot .tgc-card { position: absolute; inset: 0; }
+.sp-cnt { position: absolute; top: -7px; right: -8px; z-index: 6; min-width: 22px; height: 22px; padding: 0 4px; box-sizing: border-box; border-radius: 99px;
+  background: #e8c66a; color: #1a3a28; border: 2px solid #1a3a28; font: 900 11.5px 'Lato', sans-serif; display: flex; align-items: center; justify-content: center; }
+.sp-pin { position: absolute; top: -9px; left: -9px; z-index: 7; width: 24px; height: 24px; border-radius: 50%; background: #3cb371; color: #fff; border: 2px solid #fff;
+  font: 900 13px 'Lato', sans-serif; display: flex; align-items: center; justify-content: center; }
+.sp-noart { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: calc(var(--u) * 34);
+  background: radial-gradient(circle at 50% 40%, #2e6b4a, #12301f); }
+
+/* Gagnant : noir et or, sceau médaille */
+.tgc-card.sp-win { --tgc-fr: linear-gradient(145deg, #3a3a3a, #111 45%, #2b2b2b); }
+.tgc-card.sp-win .st { color: #e8c66a; }
+.tgc-card.sp-win .art { border: calc(var(--u) * 1.2) solid #e8c66a; }
+.tgc-card.sp-win .ban { background: linear-gradient(180deg, #2a2a2a, #151515); border: calc(var(--u) * .8) solid #e8c66a; }
+.tgc-card.sp-win .nm { color: #e8c66a; }
+.tgc-card .sp-sub { font-size: calc(var(--u) * 4.6); color: #f5edd8; font-weight: 700; margin-top: calc(var(--u) * .6); line-height: 1.15; overflow-wrap: anywhere; }
+.tgc-card .sp-sub.long { font-size: calc(var(--u) * 3.8); }
+.tgc-card .sp-seal { position: absolute; right: calc(var(--u) * 3); bottom: calc(var(--u) * 30); z-index: 4; width: calc(var(--u) * 28); height: calc(var(--u) * 28); border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff3c4, #e8c66a 40%, #9c6f1d); border: calc(var(--u) * 1.2) solid #fff3c4; color: #3b2706; font-weight: 900;
+  font-size: calc(var(--u) * 4.2); line-height: 1.1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 3px 8px rgba(0,0,0,.5); }
+.tgc-card .sp-seal b { font-size: calc(var(--u) * 9); }
+.tgc-card.sp-club .st { justify-content: space-between; padding: 0 calc(var(--u) * 2); }
+.tgc-card .sp-logo { position: absolute; top: calc(var(--u) * 3.5); left: 50%; transform: translateX(-50%); z-index: 5; width: calc(var(--u) * 26); height: calc(var(--u) * 26);
+  border-radius: 50%; background: radial-gradient(circle at 35% 30%, #2e6b4a, #143523); border: calc(var(--u) * 1.4) solid #e8c66a; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; color: #e8c66a; font-weight: 900; font-size: calc(var(--u) * 10); box-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.tgc-card .sp-logo img { width: 100%; height: 100%; object-fit: cover; }
+.tgc-card .sp-logo .ini { font-family: 'Cinzel', Georgia, serif; font-weight: 900; font-size: calc(var(--u) * 9); letter-spacing: calc(var(--u) * .2); line-height: 1; }
+.tgc-card .sp-logo .ini.i3 { font-size: calc(var(--u) * 7); }
+
+/* Participant : ticket souvenir holographique */
+.tgc-card.sp-tk { --tgc-fr: linear-gradient(135deg, #d9c6ff, #8b5fd6 30%, #c8f0ff 50%, #8b5fd6 70%, #f3d6ff); }
+.tgc-card.sp-tk .st { color: #3d1f7a; font-weight: 900; font-size: calc(var(--u) * 6.2); letter-spacing: calc(var(--u) * .8); }
+.tgc-card.sp-tk .ban { background: #fffaf0; border-top: calc(var(--u) * 1.2) dashed #8b5fd6; border-radius: 0 0 calc(var(--u) * 3) calc(var(--u) * 3); }
+.tgc-card.sp-tk .sp-sub { color: #5a32a8; }
+.tgc-card.sp-tk .sp-holo { position: absolute; inset: 0; z-index: 2; pointer-events: none; mix-blend-mode: overlay;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 45%, rgba(180,230,255,.4) 50%, transparent 62%); }
+
+/* Événement : cadre violet et ruban */
+.tgc-card.sp-evt { --tgc-fr: linear-gradient(145deg, #c9b2f2, #7b4fc9 45%, #4f2d94); }
+.tgc-card.sp-evt .st { color: #f3ecff; }
+.tgc-card.sp-evt .sp-sub { color: #5a32a8; }
+.tgc-card .sp-rib { position: absolute; top: calc(var(--u) * 13); left: calc(var(--u) * -9); transform: rotate(-38deg); width: calc(var(--u) * 60); text-align: center; z-index: 4;
+  background: linear-gradient(90deg, #5a32a8, #9b6be0, #5a32a8); color: #fff; font-weight: 900; font-size: calc(var(--u) * 5.2); letter-spacing: calc(var(--u) * .6);
+  padding: calc(var(--u) * 1.2) 0; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+
+/* Bande « Trophées » de la fiche joueur */
+.sp-band { display: flex; align-items: center; gap: 10px; background: linear-gradient(90deg, #1d4a32, #14361f); border: 2px solid #b48ae8; border-radius: 12px;
+  padding: 9px 10px 8px 14px; margin-bottom: 12px; box-shadow: 0 0 14px rgba(155,107,224,.28); }
+.sp-band .cs { display: flex; gap: 12px; flex: 1; min-width: 0; --tgc-cw: 48px; }
+.sp-band .vb { font: 900 13px 'Lato', sans-serif; color: #1a3a28; background: linear-gradient(180deg, #f0d27e, #c9954a); border: 0; border-radius: 10px; padding: 9px 11px;
+  text-align: center; line-height: 1.2; white-space: nowrap; cursor: pointer; }
+.sp-band .vb small { display: block; font-size: 11px; font-weight: 800; }
+.sp-title { font-family: 'Cinzel', serif; font-weight: 900; font-size: 12.5px; color: #5a32a8; display: flex; align-items: center; gap: 8px; margin-bottom: 6px; letter-spacing: .04em; }
+.sp-title::after { content: ''; flex: 1; height: 1px; background: rgba(122,85,53,.25); }
+
+/* Amis en commun sur une seule ligne (quand la bande des trophées est là) */
+.sp-mut { display: flex; align-items: center; gap: 6px; margin-bottom: 12px; cursor: pointer; min-width: 0; }
+.sp-mut .av { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #d6b15e; margin-left: -10px; background: #efe8d8; flex: none; }
+.sp-mut .av:first-child { margin-left: 0; }
+.sp-mut .more { font: 900 12.5px 'Lato', sans-serif; color: #7a5535; background: #efe8d8; border-radius: 99px; padding: 5px 9px; flex: none; }
+.sp-mut .nm { font-size: 12.5px; color: #7a5535; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* Fenêtres : carte en grand, vitrine, nouvelle carte — jamais de barre de défilement */
+html.sp-noscroll { overflow: hidden; }
+.sp-ov { position: fixed; inset: 0; z-index: 100010; background: radial-gradient(circle at 50% 40%, rgba(39,92,63,.97), rgba(6,14,9,.98)); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: clamp(8px, 2vh, 16px); padding: 14px; box-sizing: border-box; overflow: hidden; text-align: center; color: #f5edd8;
+  font-family: 'Lato', sans-serif; animation: spFade .3s ease both; }
+.sp-ov .zc { perspective: 1000px; }
+.sp-ov .zc .sp-slot { width: min(70vw, calc(100vh - 290px) * .714, 300px); width: min(70vw, calc(100dvh - 290px) * .714, 300px); --tgc-cw: min(70vw, calc(100vh - 290px) * .714, 300px);
+  cursor: default; transform: rotateY(var(--ry, -8deg)) rotateX(var(--rx, 4deg)); transition: transform .25s ease-out; animation: spZoom .5s cubic-bezier(.22,.61,.36,1) both; }
+.sp-ov .t { font-family: 'Cinzel', Georgia, serif; color: #e8c66a; font-size: clamp(19px, 3.8vw, 28px); font-weight: 900; line-height: 1.2; }
+.sp-ov .s { font-size: clamp(15px, 2.2vw, 18px); line-height: 1.45; max-width: 560px; }
+.sp-ov .d { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 520px; }
+.sp-ov .d span { background: rgba(232,198,106,.16); border: 1px solid rgba(232,198,106,.5); border-radius: 99px; padding: 4px 10px; font-size: 13.5px; font-weight: 700; }
+.sp-ov .btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.sp-ov .b { font: 900 clamp(15px, 2.2vw, 18px) 'Lato', sans-serif; border: 0; border-radius: 10px; padding: 11px 30px; cursor: pointer; background: linear-gradient(180deg, #f0d27e, #c9954a); color: #1a3a28; text-decoration: none; }
+.sp-ov .b.o { background: none; border: 2px solid #e8c66a; color: #e8c66a; }
+.sp-ov.vit { justify-content: flex-start; padding-top: max(16px, 3vh); }
+.sp-ov .grid { display: grid; grid-template-columns: repeat(auto-fill, 110px); justify-content: center; gap: 18px 12px; width: min(94vw, 760px); flex: 1; min-height: 0; overflow-y: auto;
+  scrollbar-width: none; padding: 10px 4px; --tgc-cw: 96px; justify-items: center; align-content: start; }
+.sp-ov .grid::-webkit-scrollbar { display: none; }
+.sp-ov .grid .sp-gi { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12.5px; line-height: 1.3; color: #cfe3d4; }
+.sp-ov.nw .zc .sp-slot { filter: drop-shadow(0 0 22px rgba(190,150,255,.7)); }
+@media (orientation: landscape) and (max-height: 520px) {
+  .sp-ov .zc .sp-slot { width: min(30vw, calc(100vh - 170px) * .714); --tgc-cw: min(30vw, calc(100vh - 170px) * .714); }
+  .sp-ov .d { display: none; }
+}
+
+/* Vitrine de l'album */
+.sp-row { display: flex; gap: 16px; overflow-x: auto; scrollbar-width: none; padding: 10px 6px 6px; --tgc-cw: 112px; }
+.sp-row::-webkit-scrollbar { display: none; }
+.sp-row .sp-it { display: flex; flex-direction: column; align-items: center; gap: 14px; font-size: 12.5px; color: #4b5a4f; text-align: center; width: 118px; flex: none; }
+.sp-row .sp-it.pk { cursor: pointer; }
+.sp-row .sp-it.pk .sp-slot { cursor: pointer; }
+.sp-hd { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sp-act { font: 900 13px 'Lato', sans-serif; color: #5a32a8; border: 1.5px dashed #9b6be0; border-radius: 8px; padding: 6px 12px; background: #f6f0ff; cursor: pointer; }
+.sp-act.go { color: #1a3a28; background: linear-gradient(180deg, #f0d27e, #c9954a); border: 0; }
+.sp-note { font-size: 12.5px; color: #6b7a6f; margin: 6px 0 0; }
+@keyframes spFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes spZoom { from { opacity: 0; transform: scale(.7) rotateY(-30deg); } to { opacity: 1; } }
+
+/* 🏛️ Carte de membre : écusson doré (club) ou argenté (clan), chouette dans une arche (20/12/2026) */
+.tgc-card.sp-mbr { --tgc-fr: linear-gradient(160deg, #fff3c4, #e8c66a 30%, #b7862e 60%, #f1cf75); }
+.tgc-card.sp-mbr.clan { --tgc-fr: linear-gradient(160deg, #d7dde2, #8a969e 35%, #4b555c 65%, #c3cbd1); }
+.tgc-card.sp-mbr .st { color: #5a3b0c; font-weight: 900; font-size: calc(var(--u) * 6); letter-spacing: calc(var(--u) * .6); white-space: nowrap; }
+.tgc-card.sp-mbr.clan .st { color: #1d2328; }
+.tgc-card.sp-mbr .art { border-radius: 50% 50% calc(var(--u) * 4) calc(var(--u) * 4) / 30% 30% calc(var(--u) * 4) calc(var(--u) * 4); }
+.tgc-card.sp-mbr .ban { background: linear-gradient(180deg, #1d4a32, #12301f); }
+.tgc-card.sp-mbr .nm { color: #e8c66a; }
+.tgc-card.sp-mbr .sp-sub { color: #f5edd8; }
+.tgc-card.gray { filter: grayscale(1) brightness(.9); }
+.sp-oldtag { position: absolute; left: 50%; bottom: -10px; transform: translateX(-50%); z-index: 8; background: #3d464d; color: #e6e9eb; border: 1px solid #aab6be;
+  border-radius: 99px; font: 800 10.5px 'Lato', sans-serif; padding: 2px 9px; white-space: nowrap; }
